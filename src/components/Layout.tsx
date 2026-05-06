@@ -9,7 +9,6 @@ export default function Layout() {
   const location = useLocation()
 
   useEffect(() => {
-    setSidebarOpen(false)
     window.scrollTo(0, 0)
   }, [location.pathname])
 

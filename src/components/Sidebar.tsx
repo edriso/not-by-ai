@@ -20,6 +20,7 @@ export default function Sidebar({ open, onClose }: Props) {
                   key={item.path}
                   to={item.path}
                   end={item.path === '/'}
+                  onClick={onClose}
                   className={({ isActive }) =>
                     `sidebar-link${isActive ? ' active' : ''}`
                   }
